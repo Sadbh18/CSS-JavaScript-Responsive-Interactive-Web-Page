@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Study Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>My Study Dashboard</h1>
+    <p id="welcome-message"></p>
+  </header>
+
+  <nav>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#tasks">Tasks</a></li>
+    <li><a href="#profile">Profile</a></li>
+  </ul>
+</nav>
+
+  <main class="card-container">
+    <!-- Section 1: Profile Card -->
+    <section id="home" class="card profile-card">
+      <h2>Sadbh Flynn</h2>
+      <p class="about-text">
+        I'm a CS230 student interested in web development and design
+      </p>
+      <img
+        src="profile.jpg"
+        alt="Profile placeholder image for student dashboard"
+      />
+    </section>
+
+    <!-- Section 2: Weekly Goals -->
+    <section id="profile" class="card">
+      <h2>Weekly Goals</h2>
+
+      <ul class="static-goals">
+        <li>Attend all lectures</li>
+        <li>Finish lab assignment</li>
+        <li>PracticeJavaScript basics</li>
+        <li>Practice responsive design</li>
+      </ul>
+
+      <button id="show-goals">Show Goals</button>
+      <ul id="goals-output"></ul>
+    </section>
+
+    <!-- Section 3: Study Status -->
+    <section id="profile" class="card">
+      <h2>Study Status</h2>
+      <p class="status-text">Status: Active</p>
+      <p id="session-count">Study sessions today: 0</p>
+
+      <div class="button-group">
+        <button id="add-session">Add Session</button>
+        <button id="reset-session">Reset</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Sadbh Flynn | CS230</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
